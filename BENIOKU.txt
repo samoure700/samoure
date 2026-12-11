@@ -1,0 +1,36 @@
+SAMOURÉ WEB SİTESİ v4 · KURULUM NOTLARI
+
+1) YAYINA ALMA
+- Bu klasörün İÇİNDEKİ her şeyi (index.html, assets klasörü, robots.txt, sitemap.xml, .htaccess dahil) hosting'in ana dizinine (public_html) yükleyin.
+- .htaccess dosyası gizli görünebilir; mutlaka yükleyin. 404 sayfasını, sıkıştırmayı ve önbelleği o açar (Apache/cPanel hostinglerde çalışır).
+- Netlify / Vercel / GitHub Pages kullanıyorsanız 404.html otomatik tanınır, .htaccess gerekmez.
+
+2) GOOGLE SEARCH CONSOLE (videodaki 19. madde)
+- https://search.google.com/search-console adresine girin, "URL ön eki" ile https://samourefragrance.com ekleyin.
+- Doğrulama yöntemi olarak "HTML etiketi"ni seçin. Size verilen <meta name="google-site-verification" ...> satırını
+  index.html içindeki "Google Search Console doğrulama kodu buraya" yazan yorum satırının yerine yapıştırın.
+- Doğrulandıktan sonra soldaki "Site haritaları" bölümüne sitemap.xml yazıp gönderin.
+
+3) SHOPIER TEŞEKKÜR SAYFASI (videodaki 4. madde)
+- Shopier panelinde ödeme sonrası yönlendirme (başarılı ödeme dönüş adresi) seçeneği varsa
+  https://samourefragrance.com/tesekkurler.html adresini girin.
+
+4) HENÜZ SHOPIER İLANI OLMAYAN 6 KOKU
+- Corium, Ebrietas, Laetitia, Maiestas, Mollis, Triumphus sayfalarında düğme "WhatsApp ile sipariş ver" olarak çalışıyor.
+- İlanlarını açtığınızda ilan numaralarını Claude'a verin, düğmeleri "Satın al"a çevirsin.
+
+5) BEKLEYEN İÇERİKLER
+- Gerçek müşteri yorumları: ana sayfada "Sizin hikâyeniz" bölümü yorum topluyor. İzinli yorumlar gelince eklenecek.
+- Kurucu fotoğrafları: Hikâyemiz sayfasındaki "Kurucular" bölümüne eklenecek.
+- Bayilik: bayi açıldığında şehir/adres ve harita eklenecek.
+
+6) REKLAM FİLMİ
+- Sitede sessiz oynuyor (altyazılı). Videodaki arka plan şarkısı telif kapsamında olduğu için ses sitede yok;
+  sesli hâli Instagram'da.
+
+7) TESTER ETİKETLERİNDEKİ QR KODLAR
+- 20 tester etiketinin QR'ı kontrol edildi; hepsi doğru adrese gidiyor: https://samourefragrance.com/urun-<koku>.html
+  (ör. Aeterna -> urun-aeterna.html). Bu sitede 20 sayfanın hepsi bu adlarla mevcut.
+- ÖNEMLİ: Ürün sayfalarının dosya adlarını (urun-....html) asla değiştirmeyin; basılı QR'lar bu adreslere gidiyor.
+- Site, adresin "www"suz hâlinde (samourefragrance.com) açılmalı. Hosting panelinde www -> www'suz yönlendirme açık olsun.
+- Lucidus ve Mellis'in tester etiketi yok; sayfaları yine de hazır.
